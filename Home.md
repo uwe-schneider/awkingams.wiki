@@ -6,3 +6,4 @@ Rules in awk are executed line by line. If a line causes certain problems, one c
 [Print Line plus 2 preceding and following lines](https://github.com/uwe-schneider/awkingams/blob/master/awk_showline_plusminus2.gms)
 
 ### Correct missing quotes in comma separated files
+Many large data sets are formatted as comma separated values (csv). The data fields are often enclosed in double quotes to avoid problems with special characters. These data sets can contain several types of errors. 
